@@ -16,13 +16,13 @@ app.use(cors({
 }));
 
 // 2. إعدادات قراءة JSON
-app.use(express.json()); 
+app.use(express.json());
 
 // 3. المسارات
 
 // 👈 إضافة هذا المسار الجديد
 app.get('/', (req, res) => {
-    res.status(200).send('<h1>Server is running! API is available at /api/auth</h1>');
+  res.status(200).send('<h1>Server is running! API is available at /api/auth</h1>');
 });
 
 app.use('/api/auth', authRouter);
@@ -30,7 +30,6 @@ app.use('/api/note', noteRouter);
 
 
 
-// 4. الاتصال بقاعدة البيانات وتشغيل الخادم بعدها
 connectToMongoDB()
   .then(() => {
     app.listen(PORT, () => {
