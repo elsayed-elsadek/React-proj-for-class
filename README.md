@@ -1,3 +1,5 @@
+## Task Manager App
+
 A single page (SPA) task and project management app, inspired by Trello, Asana and others
 
 ### Installation:
