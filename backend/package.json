@@ -6,8 +6,11 @@
     "express": "^5.1.0",
     "jsonwebtoken": "^9.0.2",
     "mongoose": "^9.0.0",
+    "dotenv": "^16.3.1",
     "nodemon": "^3.1.11"
   },
   "type": "module",
-  "start": "nodemon index.js"
+  "scripts": {
+    "start": "nodemon index.js"
+  }
 }

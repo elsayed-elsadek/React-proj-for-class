@@ -1,12 +1,17 @@
 import mongoose from "mongoose";
+import dotenv from 'dotenv';
 
-const connectToMongoDB = async ()=> {
-    try{
-        await mongoose.connect("mongodb://localhost:27017/secNodeProj");
-        console.log("Connected To DataBase");
-    }catch(error){
-console.log(`Errot while Connecting to DataBase ${error}`);
+dotenv.config();
 
+const connectToMongoDB = async () => {
+    const mongoUri = process.env.MONGO_URI || "mongodb://localhost:27017/secNodeProj";
+    try {
+        await mongoose.connect(mongoUri);
+        console.log("Connected to database:", mongoUri);
+    } catch (error) {
+        console.error(`Error while connecting to database: ${error}`);
+        throw error;
     }
-}
+};
+
 export default connectToMongoDB;
