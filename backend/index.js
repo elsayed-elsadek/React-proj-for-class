@@ -8,19 +8,18 @@ import connectToMongoDB from "./db/db.js"
 const app = express();
 const PORT = 3000;
 
-// 1. إعدادات CORS
+// CORS Middleware
 app.use(cors({
   origin: 'http://localhost:5173',
   methods: 'GET,HEAD,PUT,PATCH,POST,DELETE',
   credentials: true
 }));
 
-// 2. إعدادات قراءة JSON
+// JSON config.
 app.use(express.json());
 
-// 3. المسارات
 
-// 👈 إضافة هذا المسار الجديد
+// Auth routes
 app.get('/', (req, res) => {
   res.status(200).send('<h1>Server is running! API is available at /api/auth</h1>');
 });
@@ -29,7 +28,7 @@ app.use('/api/auth', authRouter);
 app.use('/api/note', noteRouter);
 
 
-
+// Set up MongoDB Database connection
 connectToMongoDB()
   .then(() => {
     app.listen(PORT, () => {
