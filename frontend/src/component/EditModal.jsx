@@ -57,11 +57,7 @@ const EditModal = ({ note, isOpen, onClose, onNoteUpdated }) => {
                         ×
                     </button>
                 </div>
-
-                {/* Content */}
                 <div className="p-6 space-y-4">
-
-                    {/* Title Input */}
                     <div>
                         <label className={`block text-sm font-medium mb-2 ${theme === 'dark' ? 'text-gray-300' : 'text-gray-700'}`}>
                             Title
