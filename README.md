@@ -32,7 +32,7 @@ npm run dev
 
 ### Developed by:
 
-**Elsayed ELsadek:** API and state logic + Backend
-**Omar Mohammed:** UI components
-**Ayman Magdy**: Forms (Add Task, Add Project)
-**Mohammed Yasser:** Routing and Layout
+**Elsayed ELsadek:** API and state logic + Backend <br>
+**Omar Mohammed:** UI components <br>
+**Ayman Magdy**: Forms (Add Task, Add Project) <br>
+**Mohammed Yasser:** Routing and Layout <br>
